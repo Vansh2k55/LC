@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/Vansh2k55/LC/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1953-maximum-number-of-weeks-for-which-you-can-work](https://github.com/Vansh2k55/LC/tree/master/1953-maximum-number-of-weeks-for-which-you-can-work) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Vansh2k55/LC/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2256-minimum-average-difference](https://github.com/Vansh2k55/LC/tree/master/2256-minimum-average-difference) |
 | [2561-rearranging-fruits](https://github.com/Vansh2k55/LC/tree/master/2561-rearranging-fruits) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Vansh2k55/LC/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Vansh2k55/LC/tree/master/3471-find-the-largest-almost-missing-integer) |
@@ -291,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/Vansh2k55/LC/tree/master/1480-running-sum-of-1d-array) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Vansh2k55/LC/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1854-maximum-population-year](https://github.com/Vansh2k55/LC/tree/master/1854-maximum-population-year) |
+| [2256-minimum-average-difference](https://github.com/Vansh2k55/LC/tree/master/2256-minimum-average-difference) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/Vansh2k55/LC/tree/master/2483-minimum-penalty-for-a-shop) |
 ## Pigeonhole Principle
 |  |
